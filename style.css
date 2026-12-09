@@ -1,0 +1,285 @@
+/* style.css - short version, shared by all six pages */
+
+:root {
+  --ink: #201f1e;
+  --accent: #f55c37;
+  --accent-dark: #c93a19;
+  --bg: #f5f1e8;
+  --muted: #6a665f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background-color: var(--bg);
+}
+
+/* ---------- headings, text, links ---------- */
+h1, h2, h3, h4 {
+  font-family: "Arial Black", Arial, sans-serif;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.6rem;
+  margin: 0 0 10px;
+}
+
+h2 {
+  margin-top: 2rem;
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--accent);
+}
+
+p {
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent-dark);
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+blockquote {
+  margin: 20px 0;
+  padding-left: 15px;
+  border-left: 4px solid var(--accent);
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+blockquote p {
+  color: var(--ink);
+}
+
+/* ---------- header, navigation, footer ---------- */
+header {
+  padding: 30px;
+  border-radius: 8px;
+  background-color: var(--ink);
+}
+
+header h1, header a {
+  color: white;
+}
+
+header p {
+  color: #dddddd;
+}
+
+header img {
+  display: block;
+  margin: 15px 0;
+  border: 4px solid var(--accent);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+nav {
+  margin: 15px 0;
+}
+
+nav a {
+  margin: 0 6px;
+}
+
+header a:hover {
+  color: var(--accent);
+}
+
+footer {
+  margin-top: 30px;
+  padding: 15px 25px;
+  border-radius: 8px;
+  background-color: var(--ink);
+  text-align: center;
+}
+
+footer p, footer a {
+  margin: 5px 0;
+  color: white;
+}
+
+/* ---------- sections and cards ---------- */
+section {
+  margin: 20px 0;
+  padding: 20px 25px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  margin-top: 0;
+}
+
+article {
+  margin-bottom: 15px;
+  padding: 15px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+hr {
+  border: 0;
+}
+
+figure {
+  margin: 0 0 10px;
+}
+
+figure img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ---------- skills page ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #cccccc;
+  text-align: left;
+}
+
+th {
+  background-color: var(--ink);
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f0ece3;
+}
+
+tr:hover {
+  background-color: #f9d9cf;
+}
+
+caption {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+progress, meter {
+  width: 250px;
+  height: 20px;
+}
+
+details {
+  margin-bottom: 8px;
+  padding: 10px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ---------- media page ---------- */
+img, video, iframe {
+  max-width: 100%;
+}
+
+audio {
+  display: block;
+  width: 100%;
+}
+
+/* ---------- contact page ---------- */
+fieldset {
+  margin-bottom: 15px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background-color: white;
+}
+
+legend {
+  padding: 0 8px;
+  font-weight: bold;
+  color: var(--accent-dark);
+}
+
+label {
+  font-weight: bold;
+}
+
+input, select, textarea {
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+input:hover, select:hover, textarea:hover {
+  border-color: var(--accent);
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(245, 92, 55, 0.3);
+}
+
+/* ---------- small screens ---------- */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  header {
+    padding: 20px;
+  }
+
+  nav a {
+    display: inline-block;
+  }
+
+  progress, meter {
+    width: 100%;
+  }
+
+  iframe {
+    height: 220px;
+  }
+}
